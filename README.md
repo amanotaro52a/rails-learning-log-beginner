@@ -1,24 +1,5 @@
-# README
+# タスク管理サービスを作ってみた
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+# 手順
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+1. docker compose exec web bin/rails generate scaffold コマンドを使ってUserのCRUD機能を実装し、一部の文言を日本語化する。
